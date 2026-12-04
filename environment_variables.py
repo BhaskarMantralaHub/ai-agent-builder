@@ -1,10 +1,8 @@
-# %%
 import os
 
 from dotenv import load_dotenv
 
 
-# %%
 def main():
     # Load values from a local .env file for development.
     # Existing environment variables (including GitHub Actions secrets) take priority.
@@ -22,6 +20,5 @@ def main():
     print(f"FAKE_KEY={fake_key}")
 
 
-# %%
 if __name__ == "__main__":
     main()
